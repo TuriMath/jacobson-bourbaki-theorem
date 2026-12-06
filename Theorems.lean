@@ -2,3 +2,4 @@
 import Theorems.JacobsonBourbaki.A
 import Theorems.JacobsonBourbaki.B
 import Theorems.JacobsonBourbaki.Equiv
+import Theorems.JacobsonBourbaki.Proof
