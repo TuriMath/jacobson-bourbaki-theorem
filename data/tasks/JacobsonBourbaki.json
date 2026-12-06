@@ -1,0 +1,14 @@
+{
+  "slug": "JacobsonBourbaki",
+  "issue": "TuriMath/jacobson-bourbaki-theorem#1",
+  "tier": 3,
+  "source": "L. Kadison, arXiv:0706.1215 §6 (Jacobson 1944; Jacobson, Basic Algebra II §8.2)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["jacobson_density", "IsSimpleModule", "Module.Basis.span", "LinearMap.exists_extend", "Submodule.exists_dual_map_eq_bot_of_notMem", "Module.finBasis", "rank_le", "Module.rank_lt_aleph0_iff", "LinearMap.finrank_le_finrank_of_surjective", "Matrix.mulVecLin"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Part 2 follows Jacobson: E is a simple R-module (R contains lambda(E)), Schur gives End_R E = lambda(F_R), jacobson_density makes F_R-linear maps locally elements of R; a finite E-spanning set of R bounds F_R-independent families (surjective matrix map E^k -> E^m), giving [E:F_R] finite; then End_{F_R}E = R by density on a finite basis. Part 1 uses basis coordinate functionals and an F-functional separating a from F. First try compiled after small coercion fixes (AddMonoid.End vs E →+ E)."
+}
