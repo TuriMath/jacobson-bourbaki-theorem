@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+c95ff1235411d400871408c7c441e193fdc2a07c8b7344f807a256b7388d748f  Theorems/JacobsonBourbaki/A.lean
+b807a6f95de2bab56de801cea5e3d7ea35741d429439d9b480d7ca3036b3dc6d  Theorems/JacobsonBourbaki/B.lean
+40492bb9582d608f751ffba1c93eb3a43504b5f32b2345d7a5b738064b373d0f  Theorems/JacobsonBourbaki/Equiv.lean
